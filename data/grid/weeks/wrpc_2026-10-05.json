@@ -16,11 +16,11 @@
    "url": "https://www.wrpc.gov.in/allfile/211020261503152285sum1 (1).zip"
   },
   "as_pdf": {
-   "title": "WRPC TRAS SRAS & SCUC for 05.10.2026 to 11.10.2026 (Updated on 21/10/2026)",
-   "url": "https://www.wrpc.gov.in/allfile/211020261505224599trasoct26.1.pdf"
+   "title": "WRPC Revised TRAS and SCUC of TPCL_Mundra, Kawas,Gandhar and RGPPL for the week 05.10.2026 to 11.10.2026",
+   "url": "https://www.wrpc.gov.in/allfile/201120261728499303trasoct26.1a f 5.pdf"
   }
  },
- "fetched": "2026-10-21T19:37+05:30",
+ "fetched": "2026-12-01T03:11+05:30",
  "parser_version": "2.3",
  "dsm": {
   "status": "source_mismatch",
@@ -1870,10 +1870,10 @@
    {
     "name": "GANDHAR-ComGas",
     "up_mwh": 7360.81,
-    "up_rs": 223211252.0,
+    "up_rs": 228954812.0,
     "down_mwh": 34.03,
-    "down_rs": 817404.0,
-    "net_rs": 222393848.0
+    "down_rs": 838445.0,
+    "net_rs": 228116367.0
    },
    {
     "name": "GANDHAR-RLNG",
@@ -1902,10 +1902,10 @@
    {
     "name": "KAWAS-ComGas",
     "up_mwh": 6774.08,
-    "up_rs": 201695636.0,
+    "up_rs": 206862594.0,
     "down_mwh": 181.65,
-    "down_rs": 5458280.0,
-    "net_rs": 196237356.0
+    "down_rs": 5598402.0,
+    "net_rs": 201264192.0
    },
    {
     "name": "KAWAS-RLNG",
@@ -1990,10 +1990,10 @@
    {
     "name": "RGPPL-RLNG",
     "up_mwh": 10628.81,
-    "up_rs": 302814738.0,
+    "up_rs": 301879403.0,
     "down_mwh": 0,
     "down_rs": 0,
-    "net_rs": 302814738.0
+    "net_rs": 301879403.0
    },
    {
     "name": "SIPAT I",
@@ -2662,10 +2662,10 @@
    {
     "name": "TPCL_Mundra",
     "up_mwh": 548.87,
-    "up_rs": 2903536.0,
+    "up_rs": 2925490.0,
     "down_mwh": 263.9,
-    "down_rs": 1396005.0,
-    "net_rs": 1507531.0
+    "down_rs": 1406560.0,
+    "net_rs": 1518930.0
    },
    {
     "name": "TPREL_RSP",
@@ -2702,10 +2702,10 @@
   ],
   "total": {
    "up_mwh": 32774.48,
-   "up_rs": 754331859.0,
+   "up_rs": 764328996.0,
    "down_mwh": 54397.27,
-   "down_rs": 79226657.0,
-   "net_rs": 675105202.0
+   "down_rs": 79398375.0,
+   "net_rs": 684930621.0
   }
  },
  "blocks": {
