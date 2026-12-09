@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T02:21+05:30",
+ "generated": "2026-12-10T05:18+05:30",
  "sources": [
   {
    "id": "ERPC",
    "name": "ERPC weekly DSM, SRAS and TRAS accounts",
    "publisher": "Eastern Regional Power Committee",
    "url": "https://www.erpc.gov.in/",
-   "last_checked": "2026-12-09T02:19+05:30",
+   "last_checked": "2026-12-10T05:12+05:30",
    "kind": "rpc",
    "status": "ok",
    "data_through": "2026-11-29",
@@ -17,11 +17,11 @@
    "documents": {
     "account_pdf": {
      "title": "DSM, SRAS, TRAS and SCUC Settlement Account for the period from 23.11.2026 to 29.11.2026 (PDF)",
-     "url": "https://www.erpc.gov.in/commercials/multiple-document/download/eyJpdiI6ImQvd0lETnN2eGUxRlAxcFdtSEN3a2c9PSIsInZhbHVlIjoiSFZ5RC9ncW9ZbXdsaTZDemk2TVVxQT09IiwibWFjIjoiOTllM2RkYjJlMTJkNzI1NjM2NDYyMmRkMzFlYTM0OGY0MmZlMjI3NmE4NmY0ZDBmYzVjMzBmYzM5ZjM3YWY1ZSIsInRhZyI6IiJ9.pdf"
+     "url": "https://www.erpc.gov.in/commercials/multiple-document/download/eyJpdiI6IlpYVFNESERQU1c5ekhRWEtiL3ZVWUE9PSIsInZhbHVlIjoiVVR0a2VFRmJ4Rk1QUS85REpESDNjZz09IiwibWFjIjoiMjRjNzRiMjlmMGY0N2E4YzM5N2RmNzg5NjMzMGQwZGM2OTY0NjY2YWNjNGQ0ODQ1OTZhMmYxZmNhMmNhMmUyNSIsInRhZyI6IiJ9.pdf"
     },
     "blocks_xlsx": {
      "title": "DSM, SRAS, TRAS and SCUC Settlement Account for the period from 23.11.2026 to 29.11.2026 – block-wise data",
-     "url": "https://www.erpc.gov.in/commercials/upload-doc/download/eyJpdiI6IitIUHdDeGxpZjNSMkpJclFOa2FCZWc9PSIsInZhbHVlIjoiT0hXS0s5dGdNbmRlcENmejJzVE82dz09IiwibWFjIjoiODhmMmMzZWM4MzhhNDU3MjQxM2JkNzc0NGY3NzQ2MzlhYTU0NWRmODQzNDA2ZWJiMmViMTRjZTAwMDEzNzJkMCIsInRhZyI6IiJ9/0"
+     "url": "https://www.erpc.gov.in/commercials/upload-doc/download/eyJpdiI6IjMxc0lnMnR0TWFmdVVGaHpsRGZVU0E9PSIsInZhbHVlIjoiYW91WHNyY0VjYUVkLzZTTStDaWxQUT09IiwibWFjIjoiYmY0YjcwMzhkOGRiMzQxZjNlMjRiNjYxNTcxNjA0N2FlMTI1OTM4MzhmNjBkYzMyMzY5OWE2ZWI3NDA1NWE4YiIsInRhZyI6IiJ9/0"
     }
    },
    "message": ""
@@ -31,7 +31,7 @@
    "name": "WRPC weekly DSM, SRAS and TRAS accounts",
    "publisher": "Western Regional Power Committee",
    "url": "https://www.wrpc.gov.in/menu/DSM_342",
-   "last_checked": "2026-12-09T02:19+05:30",
+   "last_checked": "2026-12-10T05:12+05:30",
    "kind": "rpc",
    "status": "partial",
    "data_through": "2026-11-29",
@@ -42,15 +42,15 @@
    "documents": {
     "dsm_pdf": {
      "title": "WRPC DSM account, Week from 23.11.2026 to 29.11.2026 (Issued on 08.12.2026)",
-     "url": "https://www.wrpc.gov.in/allfile/081220261700275730dsmnov26.4.pdf"
+     "url": "https://www.wrpc.gov.in/allfile/091220261721067249dsmnov26.4 (1).pdf"
     },
     "blocks_zip": {
      "title": "WRPC all-member block-wise data, 23.11.2026 to 29.11.2026",
-     "url": "https://www.wrpc.gov.in/allfile/081220261701477382sum4 (3).zip"
+     "url": "https://www.wrpc.gov.in/allfile/091220261721399852sum4 (4).zip"
     },
     "as_pdf": {
      "title": "WRPC TRAS SRAS & SCUC for 23.11.2026 to 29.11.2026 (Updated on 08.12.2026)",
-     "url": "https://www.wrpc.gov.in/allfile/081220261539006376trasnov26.4.pdf"
+     "url": "https://www.wrpc.gov.in/allfile/091220261600573072trasnov26.4.pdf"
     }
    },
    "message": "DSM account – totals do not tie (weeks of 23 Nov, 16 Nov, 09 Nov, 02 Nov, 26 Oct, 19 Oct, 12 Oct, 05 Oct). Latest: Each entity row reconciles (payable − receivable = printed net), but WRPC's printed total differs from the sum of its rows by ₹6,734,736 payable and ₹19,060,986 receivable. Rows are shown as printed. block-level DSM – only partly reconciles (weeks of 23 Nov, 26 Oct). Latest: 0 entities' block sums differ from the weekly account; 1 account rows have no block data."
@@ -60,10 +60,10 @@
    "name": "NERPC weekly DSM, SRAS and TRAS accounts",
    "publisher": "North-Eastern Regional Power Committee",
    "url": "https://nerpc.gov.in/?page_id=5872",
-   "last_checked": "2026-12-09T02:20+05:30",
+   "last_checked": "2026-12-10T05:12+05:30",
    "kind": "rpc",
    "status": "unreachable",
-   "message": "listing page failed: giving up on https://nerpc.gov.in/?page_id=5872: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+   "message": "listing page failed: giving up on https://nerpc.gov.in/?page_id=5872: <urlopen error timed out>"
   },
   {
    "id": "NRPC",
@@ -71,7 +71,7 @@
    "name": "NRPC weekly DSM / SRAS / TRAS accounts",
    "publisher": "Northern Regional Power Committee",
    "url": "https://nrpc.gov.in/",
-   "last_checked": "2026-12-09T02:20+05:30",
+   "last_checked": "2026-12-10T05:17+05:30",
    "status": "blocked",
    "message": "the site's document API answers 401 Unauthorized without a login"
   },
@@ -81,7 +81,7 @@
    "name": "SRPC weekly DSM / SRAS / TRAS accounts",
    "publisher": "Southern Regional Power Committee",
    "url": "https://srpc.kar.nic.in/",
-   "last_checked": "2026-12-09T02:21+05:30",
+   "last_checked": "2026-12-10T05:18+05:30",
    "status": "unreachable",
    "message": "connection reset during TLS handshake from this network"
   },
@@ -91,7 +91,7 @@
    "name": "Grid-India daily frequency profile",
    "publisher": "Grid Controller of India",
    "url": "https://report.grid-india.in/",
-   "last_checked": "2026-12-09T02:21+05:30",
+   "last_checked": "2026-12-10T05:18+05:30",
    "status": "unreachable",
    "message": "host refused the connection from this network"
   },
@@ -101,7 +101,7 @@
    "name": "Grid-India ancillary services dispatch reports",
    "publisher": "Grid Controller of India",
    "url": "https://grid-india.in/",
-   "last_checked": "2026-12-09T02:21+05:30",
+   "last_checked": "2026-12-10T05:18+05:30",
    "status": "unreachable",
    "message": "host refused the connection from this network"
   },
@@ -111,7 +111,7 @@
    "name": "PXIL TRAS market results",
    "publisher": "Power Exchange India",
    "url": "https://www.pxil.co.in/",
-   "last_checked": "2026-12-09T02:21+05:30",
+   "last_checked": "2026-12-10T05:18+05:30",
    "status": "unreachable",
    "message": "connection reset during TLS handshake from this network"
   },
@@ -121,7 +121,7 @@
    "name": "IEX TRAS market results",
    "publisher": "Indian Energy Exchange",
    "url": "https://www.iexindia.com/market-data/day-ahead-market/market-snapshot",
-   "last_checked": "2026-12-09T02:21+05:30",
+   "last_checked": "2026-12-10T05:18+05:30",
    "status": "not_published",
    "message": "no public TRAS segment in IEX's market-data site or API (checked market-data menu and /api/v1)"
   },
@@ -131,7 +131,7 @@
    "name": "HPX TRAS market results",
    "publisher": "Hindustan Power Exchange",
    "url": "https://www.hpxindia.com/",
-   "last_checked": "2026-12-09T02:21+05:30",
+   "last_checked": "2026-12-10T05:18+05:30",
    "status": "not_published",
    "message": "HPX publishes only DAM snapshot and area-price pages publicly; no TRAS results page found"
   }
